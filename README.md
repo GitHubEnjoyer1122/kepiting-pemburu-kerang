@@ -30,7 +30,6 @@ Disarankan untuk merapikan nama file utama menjadi `kerang_astar.py` di dalam *r
 ```text
 kepiting-pemburu-kerang/
 ├── kerang_astar.py      # Kode utama simulasi, algoritma, UI, dan analisis
-├── requirements.txt     # Daftar library yang dibutuhkan (pygame)
 └── README.md            # Dokumentasi proyek
 ```
 
